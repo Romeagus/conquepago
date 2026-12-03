@@ -1,0 +1,29 @@
+{
+  "name": "con-que-pago",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Asistente inteligente y geolocalizado para elegir el mejor medio de pago según promociones y topes de reintegro.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "bot": "node bot/telegramBot.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && npx wrangler deploy"
+  },
+  "dependencies": {
+    "html5-qrcode": "^2.3.8",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^5.4.11",
+    "wrangler": "^4.170.0"
+  }
+}

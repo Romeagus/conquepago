@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-ssr
+.wrangler
+*.local
+.env
+.env.*
+!.env.example
+bot/telegram-users.json
